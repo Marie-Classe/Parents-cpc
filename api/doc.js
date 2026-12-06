@@ -1,5 +1,3 @@
-// Fonction Vercel : télécharge le Google Doc en PDF et le renvoie à la page.
-// Le document doit être partagé : « Tous les utilisateurs disposant du lien » (lecteur).
 const DOC_ID = '1b9eZNFb9RCHUMCuhjr9-aUPv0sAmUiP6wlG0fKoZvmw';
 
 module.exports = async (req, res) => {
